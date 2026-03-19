@@ -1,0 +1,179 @@
+/* 🎨 CONFIGURACIÓN DE COLORES PERSONALIZADA */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #b1b1b8; /* Fondo más suave */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+}
+
+/* ESTILO DE "CAJÓN" (CARDS) */
+.card {
+    background-color: #ffffff;
+    border-radius: 12px; /* Bordes un poco más sobrios */
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 30px rgba(80, 1, 1, 0.05);
+    /* COLOR PERSONALIZADO: Azul Turquesa */
+    border-left: 10px solid #bdbaf0; 
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.02); /* Efecto de crecimiento suave */
+    box-shadow: 0 12px 40px rgba(0,0,0,0.1);
+}
+
+/* NAVEGACIÓN */
+.nav-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: none;
+    background: #2d3436;
+}
+
+.link-inicio {
+    color: #b5aff0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-github {
+    background-color: #8588ca;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-github:hover {
+    background-color: #55efc4;
+}
+
+/* SECCIÓN PERFIL */
+.profile-section {
+    text-align: center;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #00b894;
+    margin-bottom: 15px;
+}
+
+/* SOFTWARE GRID */
+.software-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.software-item {
+    text-align: center;
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 15px;
+    width: 100px;
+    border: 1px solid #dfe6e9;
+}
+
+.software-icon {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+
+.software-name {
+    display: block;
+    font-weight: bold;
+    font-size: 0.8em;
+    color: #2d3436;
+}
+
+/* SECCIÓN DESTACADA (INTERÉS) */
+.highlight {
+    background-color: #e3f2fd; /* Azul claro */
+    border-left: 10px solid #0984e3;
+}
+
+/* SECCIÓN FIRMA */
+.firma-wrapper {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.firma-img {
+    width: 130px;
+    height: auto;
+    filter: grayscale(1); /* Firma estética en blanco y negro */
+    margin: 10px 0;
+}
+
+.profe-name {
+    font-weight: bold;
+    color: #00b894;
+}
+
+/* FOOTER */
+.footer-section {
+    text-align: center;
+    border-left: none;
+    border-top: 8px solid #00b894;
+}
+
+.social-link {
+    margin: 0 15px;
+    color: #0984e3;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.social-link:hover {
+    text-decoration: underline;
+}
+
+/* EFECTOS DE ANIMACIÓN */
+.hidden {
+    opacity: 0;
+    filter: blur(5px);
+    transform: translateY(30px);
+    transition: all 1s;
+}
+
+.show {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+}
+
+/* MODO OSCURO */
+.dark-theme {
+    background-color: #0f172a !important;
+}
+.dark-theme .card {
+    background-color: #1e293b !important;
+    color: white !important;
+    border-left-color: #55efc4 !important;
+}
+.dark-theme .card p, .dark-theme .card h2, .dark-theme .card h3, .dark-theme .software-name {
+    color: #f1f2f6 !important;
+}
+.dark-theme .software-item {
+    background: #334155;
+    border: none;
+}
